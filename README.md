@@ -265,6 +265,7 @@ A curated list of resources about AI agents for Computer Use, including research
 
 - [Explorer: Scaling Exploration-driven Web Trajectory Synthesis for Multimodal Web Agents](https://arxiv.org/pdf/2502.11357) (Feb. 2025)
   - Scalable multi-agent pipeline that leverages exploration for diverse web agent trajectory synthesis.
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 24.57M+ structured CSV datasets across 140+ families via REST API and MCP.
 
 - [OS-Genesis: Automating GUI Agent Trajectory Construction via Reverse Task Synthesis](https://arxiv.org/abs/2412.19723) (Dec. 2024)
   - Novel interaction-driven approach for automated GUI trajectory synthesis
