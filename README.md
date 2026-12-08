@@ -223,6 +223,11 @@ A curated list of resources about AI agents for Computer Use, including research
 
 ### UI Grounding
 
+- [Deixis: small multilingual GUI grounding models](https://huggingface.co/eschatialabs/Deixis-4B) (Dec. 2026)
+  - 0.8B and 4B models fine-tuned from Holo-3.1 that answer with a click point, a box, a drag, or a refusal when the target is absent
+  - English, Turkish, German, Japanese, Korean and Simplified Chinese; benchmark included (DeixisBench)
+  - [Code](https://github.com/EschatiaLabs/Deixis)
+
 - [OmniParser for Pure Vision Based GUI Agent](https://arxiv.org/pdf/2408.00203) (Aug. 2024)
   - Novel vision-based screen parsing method for UI screenshots
   - Combines finetuned interactable icon detection and functional description models
