@@ -550,6 +550,10 @@ A curated list of resources about AI agents for Computer Use, including research
   - Commercial computer control capability
   - Integrated with Claude 3.5 models
 
+- [Incredible](https://www.incredible.one)
+  - Desktop AI agent platform for macOS and Windows operating across browsers, local files, and 3,000+ connected apps
+  - Supports scheduled routines, MCP servers, plain Markdown memory, and human-in-the-loop approvals
+
 - [Multion](https://www.multion.ai)
   - AI agents that can fully complete tasks in any web environment.
 
