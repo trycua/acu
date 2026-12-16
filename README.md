@@ -536,6 +536,10 @@ A curated list of resources about AI agents for Computer Use, including research
   - Cross-platform GUI automation
   - Python-based control library
 
+- [computer-use-mini](https://github.com/joenayer/computer-use-mini)
+  - Single ~8 MB Rust MCP server for signed-in Chrome, background desktop GUI, persistent PTY shells, and local files
+  - Non-focus-stealing Windows UIA / Linux X11+AT-SPI2 & Chrome MV3 extension + CDP fallback
+
 <br/>
 </details>
 
