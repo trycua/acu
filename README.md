@@ -557,6 +557,10 @@ A curated list of resources about AI agents for Computer Use, including research
   - Advanced AI agent for real-world applications.
   - Scores 67% on WebVoyager
 
+- [TestMu Embody](https://www.testmuai.com/embody/)
+  - Hosted computer-use sandbox: agents lease a macOS VM, Linux desktop, iOS Simulator, Android emulator, real Android phone or real iPhone over one MCP server
+  - Screenshots, taps, typing and shell commands; billed per minute, machine wiped after every lease
+
 <br/>
 </details>
 
