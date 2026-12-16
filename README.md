@@ -536,6 +536,10 @@ A curated list of resources about AI agents for Computer Use, including research
   - Cross-platform GUI automation
   - Python-based control library
 
+- [OpenDive](https://github.com/elreco/opendive)
+  - Voice and text control for desktop applications on Windows, macOS and Linux
+  - Uses Cua Driver for desktop input and supports previewing proposed actions
+
 <br/>
 </details>
 
