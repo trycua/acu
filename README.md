@@ -536,6 +536,11 @@ A curated list of resources about AI agents for Computer Use, including research
   - Cross-platform GUI automation
   - Python-based control library
 
+- [AGYUse](https://github.com/GasYt/Antigravity-use)
+  - Windows 10/11 Computer Use MCP server for Google Antigravity
+  - UIA tree-first with incremental diff (94% smaller multi-turn context), occluded-window control
+  - Python implementation
+
 <br/>
 </details>
 
