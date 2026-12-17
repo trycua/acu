@@ -393,6 +393,10 @@ A curated list of resources about AI agents for Computer Use, including research
 
 ### Frameworks & Models
 
+- [ArsiDesk](https://github.com/mikilezen/arsidesk)
+  - Open-source AI agent for Windows desktop automation
+  - Controls Windows apps from natural-language instructions and requires approval for sensitive actions
+
 - [AutoGen](https://github.com/microsoft/autogen)
   - Framework for building AI agent systems.
   - It simplifies the creation of event-driven, distributed, scalable, and resilient agentic applications.
