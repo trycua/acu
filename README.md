@@ -472,6 +472,11 @@ A curated list of resources about AI agents for Computer Use, including research
   - AI web agent framework
   - Automate browser-based workflows with LLMs using vision and HTML extraction
 
+- [Starfall](https://github.com/isonlycoolie/starfall)  
+  - Native desktop app for Windows and macOS, written in Rust  
+  - Reads accessibility controls as text and sends only changes; takes a picture only when text is not enough  
+  - Works through Claude Code, Codex, an API key or a local model, with on-device speech recognition  
+
 - [Surfkit](https://github.com/agentsea/surfkit)  
   - Device operation toolkit  
   - Extensible agent framework  
