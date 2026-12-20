@@ -535,6 +535,7 @@ A curated list of resources about AI agents for Computer Use, including research
 - [PyAutoGUI](https://github.com/asweigart/pyautogui)
   - Cross-platform GUI automation
   - Python-based control library
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 <br/>
 </details>
