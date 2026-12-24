@@ -431,6 +431,11 @@ A curated list of resources about AI agents for Computer Use, including research
   - Distributed agent builder platform  
   - Build tools with existing code  
 
+- [Jester](https://github.com/Projectmonetspace/Jester)
+  - Desktop assistant for Windows, Linux and macOS, and a native Android app
+  - Works with any hosted, local or OpenAI-compatible model
+  - Reads the accessibility tree first and uses screenshots when needed
+
 - [LaVague](https://github.com/lavague-ai/LaVague)  
   - AI web agent framework  
   - Modular architecture  
