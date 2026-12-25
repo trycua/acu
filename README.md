@@ -463,6 +463,10 @@ A curated list of resources about AI agents for Computer Use, including research
   - Open-source implementation of computer control capabilities  
   - Secure sandboxed environment for AI agents  
 
+- [ru-open-skydive](https://github.com/uniteonline/ru-open-skydive)  
+  - Windows-first voice + screen computer-use agent with floating HUD, click-through overlay, local banking PrivacyGuard, and optional background Cua Driver MCP mode  
+  - Zero-dependency Python stdlib core with Win32 Unicode (`KEYEVENTF_UNICODE`) input and Per-Monitor DPI v2 support  
+
 - [Self-Operating Computer](https://github.com/OthersideAI/self-operating-computer) (Nov. 2023) 
   - The first Computer Use framework created
   - Computer control framework  
