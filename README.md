@@ -476,6 +476,10 @@ A curated list of resources about AI agents for Computer Use, including research
   - Device operation toolkit  
   - Extensible agent framework  
 
+- [urPal](https://github.com/Sh1fuIs/urPal)  
+  - Windows agent by voice or text that works in your real apps, runs on Gemini Live  
+  - Can run two agents in your own Chrome, asks before it sends, posts, pays or deletes  
+
 - [WebMarker](https://github.com/reidbarber/webmarker)  
   - Web page annotation tool  
   - Vision-language model support
