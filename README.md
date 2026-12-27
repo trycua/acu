@@ -550,6 +550,9 @@ A curated list of resources about AI agents for Computer Use, including research
   - Commercial computer control capability
   - Integrated with Claude 3.5 models
 
+- [dusk bot](https://dusk.bot)
+  - Desktop app where each AI bot gets its own browser and desktop, which you can watch and take over. Source-available, free for personal use.
+
 - [Multion](https://www.multion.ai)
   - AI agents that can fully complete tasks in any web environment.
 
