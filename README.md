@@ -69,6 +69,10 @@ A curated list of resources about AI agents for Computer Use, including research
 
 ### Frameworks & Models
 
+- [TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286) (Dec. 2026)
+  - Stores a visual key for a brief job alert and finds the report after the list is sorted
+  - Tests whether reversing alerts changes the agent's click on an otherwise identical final screen
+
 - [Reinforcement Learning for Long-Horizon Interactive LLM Agents](https://arxiv.org/abs/2502.01600) (Feb. 2025)
   - Novel RL approach (LOOP) for training IDAs directly in target environments
   - 32B parameter agent outperforms OpenAI o1 by 9 percentage points on AppWorld
