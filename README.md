@@ -432,7 +432,7 @@ A curated list of resources about AI agents for Computer Use, including research
   - Build tools with existing code  
 
 - [Jester](https://github.com/Projectmonetspace/Jester)
-  - Desktop assistant for Windows, Linux and macOS, and a native Android app
+  - Desktop assistant for Windows and Linux (macOS build not yet tested), and a native Android app
   - Works with any hosted, local or OpenAI-compatible model
   - Reads the accessibility tree first and uses screenshots when needed
 
